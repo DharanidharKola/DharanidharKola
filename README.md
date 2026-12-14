@@ -40,6 +40,7 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 <p>
   <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/FAISS-1877F2?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/SurrealDB-FF00A0?style=for-the-badge&logo=surrealdb&logoColor=pink" />
 </p>
 
 ### Backend & Frameworks
