@@ -20,38 +20,50 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 
 ## 🚀 Featured Projects
 
-### 🤖 1. TKD Intelligence AI
-Taekwondo-focused AI project.
+### 🥋 1. TKD Intelligence AI
+AI-powered Taekwondo training and management application exploring intelligent technology solutions for martial arts.
 
-[View Repository](https://github.com/DharanidharKola/TKD-Intelligence-AI)
+**Focus:** Artificial Intelligence | Taekwondo | Training Management
 
-### 📚 2. AI Student Doubt Assistant
-An AI-powered PDF question-answering application using Retrieval-Augmented Generation (RAG).
+[🔗 View Repository](https://github.com/DharanidharKola/TKD-Intelligence-AI)
 
-**Tech:** Python | Pinecone | Streamlit | RAG
+---
 
-[View Repository](https://github.com/DharanidharKola/student-doubt-assistant)
+### 📚 2. AI Student Doubt-Solving Assistant
+An AI-powered document question-answering application that allows students to upload PDFs and ask questions using Retrieval-Augmented Generation (RAG).
+
+**Tech Stack:** Python | Pinecone | Streamlit | RAG
+
+[🔗 View Repository](https://github.com/DharanidharKola/student-doubt-assistant)
+
+---
 
 ### 📄 3. AI Resume Analyzer
-An AI-powered application for analyzing resumes and job descriptions.
+An AI-powered application designed to analyze resumes and job descriptions, helping identify relevant skills and potential gaps.
 
-**Tech:** Python | FastAPI | NLP
+**Tech Stack:** Python | FastAPI | NLP
 
-[View Repository](https://github.com/DharanidharKola/AI-Resume-Analyzer)
+[🔗 View Repository](https://github.com/DharanidharKola/AI-Resume-Analyzer)
 
-### 🧠 4. AI Complaint Management System
-An intelligent pharmaceutical complaint management application.
+---
 
-**Tech:** React | FastAPI | LangGraph | PostgreSQL
+### 🧠 4. AI Pharmaceutical Complaint Management System
+An intelligent complaint management application built to support pharmaceutical complaint workflows using AI-driven processing.
 
-[View Repository](https://github.com/DharanidharKola/aivoa-ai-complaint-system)
+**Tech Stack:** React | FastAPI | LangGraph | PostgreSQL
 
-### 🔍 5. RAG with Pinecone and Groq
-A Retrieval-Augmented Generation implementation integrating vector search and LLM-powered responses.
+[🔗 View Repository](https://github.com/DharanidharKola/aivoa-ai-complaint-system)
 
-**Tech:** Python | Pinecone | Groq | RAG
+---
 
-[View Repository](https://github.com/DharanidharKola/rag-pinecone-groq)
+### 🔍 5. RAG Application with Pinecone and Groq
+A Retrieval-Augmented Generation implementation integrating vector database retrieval with LLM-powered response generation.
+
+**Tech Stack:** Python | Pinecone | Groq | RAG
+
+[🔗 View Repository](https://github.com/DharanidharKola/rag-pinecone-groq)
+
+---
 
 ---
 
