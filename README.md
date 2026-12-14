@@ -31,7 +31,6 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
   <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge&logo=graphql&logoColor=white" />
   <img src="https://img.shields.io/badge/CrewAI-5A3FFF?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/LLaMA-0467DF?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-7B2CBF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Prompt_Engineering-008080?style=for-the-badge" />
