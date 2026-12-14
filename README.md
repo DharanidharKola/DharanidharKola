@@ -82,6 +82,21 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DharanidharKola&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DharanidharKola&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DharanidharKola&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
 ## 🎯 Current Focus
 
 - Building practical Agentic AI applications
