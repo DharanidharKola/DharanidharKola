@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" alt="Dharanidhar Kola - Generative AI Engineer">
+  <img src="./github-banner.png"
+       alt="Dharanidhar Kola - Generative AI Engineer"
+       width="100%">
 </p>
 
 # Hi, I'm Dharanidhar Kola 👋
