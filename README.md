@@ -16,24 +16,25 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| Deep Financial Research Agent | Multi-agent financial research and report generation | LangGraph, LangChain, Pinecone, Groq |
-| AI Student Doubt Assistant | PDF-based question-answering application | RAG, Pinecone, Streamlit |
-| AI Complaint Management System | Intelligent complaint management workflow | FastAPI, LangGraph, PostgreSQL |
-| Resume Analyzer | Resume and job description analysis | Python, FastAPI, NLP |
-| Semantic Quote Retrieval | Semantic search using embeddings | Python, RAG, Vector Search |
-| Food Wastage Monitoring | Food wastage analysis application | Python, Streamlit |
+| Project                        | Description                                               | Technologies                   |
+| ------------------------------ | --------------------------------------------------------- | ------------------------------ |
+| AI Student Doubt Assistant     | PDF-based question-answering application                  | RAG, Pinecone, Streamlit       |
+| AI Complaint Management System | Intelligent complaint management workflow                 | FastAPI, LangGraph, PostgreSQL |
+| Resume Analyzer                | Resume and job description analysis                       | Python, FastAPI, NLP           |
+| Semantic Quote Retrieval       | Semantic search using embeddings                          | Python, RAG, Vector Search     |
+| Food Wastage Monitoring        | Food wastage analysis application                         | Python, Streamlit              |
+| Taekwondo Management System    | Taekwondo training, student management and class tracking | Python, SQL                    |
 
 ---
 
 ## 💻 Technical Skills
 
-**Programming Languages**
-- Python
-- SQL
+### Programming Languages
 
-**Generative AI & LLM Frameworks**
+- Python
+
+### Generative AI & LLM Frameworks
+
 - LangChain
 - LangGraph
 - CrewAI
@@ -41,7 +42,8 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 - AWS Bedrock
 - LLaMA Models
 
-**AI Concepts**
+### AI Concepts
+
 - Retrieval-Augmented Generation (RAG)
 - Agentic AI
 - Multi-Agent Systems
@@ -49,17 +51,20 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 - Semantic Search
 - Vector Embeddings
 
-**Vector Databases**
+### Vector Databases
+
 - Pinecone
 - FAISS
 
-**Backend & Application Development**
+### Backend & Application Development
+
 - FastAPI
 - Streamlit
 - PostgreSQL
 - MySQL
 
-**Data Science & Analytics**
+### Data Science & Analytics
+
 - Pandas
 - NumPy
 - Scikit-learn
