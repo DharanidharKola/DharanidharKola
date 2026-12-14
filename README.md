@@ -20,14 +20,38 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 
 ## 🚀 Featured Projects
 
-| Project                        | Description                                               | Technologies                   |
-| ------------------------------ | --------------------------------------------------------- | ------------------------------ |
-| AI Student Doubt Assistant     | PDF-based question-answering application                  | RAG, Pinecone, Streamlit       |
-| AI Complaint Management System | Intelligent complaint management workflow                 | FastAPI, LangGraph, PostgreSQL |
-| Resume Analyzer                | Resume and job description analysis                       | Python, FastAPI, NLP           |
-| Semantic Quote Retrieval       | Semantic search using embeddings                          | Python, RAG, Vector Search     |
-| Food Wastage Monitoring        | Food wastage analysis application                         | Python, Streamlit              |
-| Taekwondo Management System    | Taekwondo training, student management and class tracking | Python, SQL                    |
+### 🤖 1. TKD Intelligence AI
+Taekwondo-focused AI project.
+
+[View Repository](https://github.com/DharanidharKola/TKD-Intelligence-AI)
+
+### 📚 2. AI Student Doubt Assistant
+An AI-powered PDF question-answering application using Retrieval-Augmented Generation (RAG).
+
+**Tech:** Python | Pinecone | Streamlit | RAG
+
+[View Repository](https://github.com/DharanidharKola/student-doubt-assistant)
+
+### 📄 3. AI Resume Analyzer
+An AI-powered application for analyzing resumes and job descriptions.
+
+**Tech:** Python | FastAPI | NLP
+
+[View Repository](https://github.com/DharanidharKola/AI-Resume-Analyzer)
+
+### 🧠 4. AI Complaint Management System
+An intelligent pharmaceutical complaint management application.
+
+**Tech:** React | FastAPI | LangGraph | PostgreSQL
+
+[View Repository](https://github.com/DharanidharKola/aivoa-ai-complaint-system)
+
+### 🔍 5. RAG with Pinecone and Groq
+A Retrieval-Augmented Generation implementation integrating vector search and LLM-powered responses.
+
+**Tech:** Python | Pinecone | Groq | RAG
+
+[View Repository](https://github.com/DharanidharKola/rag-pinecone-groq)
 
 ---
 
