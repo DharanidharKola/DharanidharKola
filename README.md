@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Dharanidhar Kola - Generative AI Engineer">
+</p>
+
 # Hi, I'm Dharanidhar Kola 👋
 
 ### Generative AI Engineer | Agentic AI | LLM Applications
