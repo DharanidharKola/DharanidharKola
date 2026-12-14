@@ -31,57 +31,56 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 
 ---
 
-## 💻 Technical Skills
+## 💻 Tech Stack
 
 ### Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-- Python
-
-### Generative AI & LLM Frameworks
-
-- LangChain
-- LangGraph
-- CrewAI
-- Groq API
-- AWS Bedrock
-- LLaMA Models
-
-### AI Concepts
-
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI
-- Multi-Agent Systems
-- Prompt Engineering
-- Semantic Search
-- Vector Embeddings
+### Generative AI & Agentic AI
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/CrewAI-5A3FFF?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
 
 ### Vector Databases
+<p>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-1877F2?style=for-the-badge&logoColor=white" />
+</p>
 
-- Pinecone
-- FAISS
+### Backend & Frameworks
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
-### Backend & Application Development
-
-- FastAPI
-- Streamlit
-- PostgreSQL
-- MySQL
+### Databases
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 ### Data Science & Analytics
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
 
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Power BI
-
----
-
-## 🛠️ Tools & Technologies
-
-Python | Git | GitHub | VS Code | Google Colab | Postman
-
----
+### Development Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+</p>
 
 ## 🎯 Current Focus
 
