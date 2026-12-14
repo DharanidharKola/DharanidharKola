@@ -87,7 +87,7 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 ## 🤝 Let's Connect
 
 - GitHub: [@DharanidharKola](https://github.com/DharanidharKola)
-- LinkedIn: [https://www.linkedin.com/in/dharanidharkola/]
+- LinkedIn: [](https://www.linkedin.com/in/dharanidharkola/)
 
 I'm always interested in collaborating on Generative AI, Agentic AI, and open-source projects.
 
