@@ -18,55 +18,6 @@ I enjoy developing AI-powered solutions, designing multi-agent workflows, integr
 
 ---
 
-## 🚀 Featured Projects
-
-### 🥋 1. TKD Intelligence AI
-AI-powered Taekwondo training and management application exploring intelligent technology solutions for martial arts.
-
-**Focus:** Artificial Intelligence | Taekwondo | Training Management
-
-[🔗 View Repository](https://github.com/DharanidharKola/TKD-Intelligence-AI)
-
----
-
-### 📚 2. AI Student Doubt-Solving Assistant
-An AI-powered document question-answering application that allows students to upload PDFs and ask questions using Retrieval-Augmented Generation (RAG).
-
-**Tech Stack:** Python | Pinecone | Streamlit | RAG
-
-[🔗 View Repository](https://github.com/DharanidharKola/student-doubt-assistant)
-
----
-
-### 📄 3. AI Resume Analyzer
-An AI-powered application designed to analyze resumes and job descriptions, helping identify relevant skills and potential gaps.
-
-**Tech Stack:** Python | FastAPI | NLP
-
-[🔗 View Repository](https://github.com/DharanidharKola/AI-Resume-Analyzer)
-
----
-
-### 🧠 4. AI Pharmaceutical Complaint Management System
-An intelligent complaint management application built to support pharmaceutical complaint workflows using AI-driven processing.
-
-**Tech Stack:** React | FastAPI | LangGraph | PostgreSQL
-
-[🔗 View Repository](https://github.com/DharanidharKola/aivoa-ai-complaint-system)
-
----
-
-### 🔍 5. RAG Application with Pinecone and Groq
-A Retrieval-Augmented Generation implementation integrating vector database retrieval with LLM-powered response generation.
-
-**Tech Stack:** Python | Pinecone | Groq | RAG
-
-[🔗 View Repository](https://github.com/DharanidharKola/rag-pinecone-groq)
-
----
-
----
-
 ## 💻 Tech Stack
 
 ### Programming Languages
@@ -80,7 +31,6 @@ A Retrieval-Augmented Generation implementation integrating vector database retr
   <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge&logo=graphql&logoColor=white" />
   <img src="https://img.shields.io/badge/CrewAI-5A3FFF?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
 
 ### Vector Databases
