@@ -41,24 +41,24 @@
 
 <div align="center">
 <table><tr><td width="49%">
-<a href="[https://github.com/DharanidharKola/AI-Resume-Analyzer](https://github.com/DharanidharKola/AI-Resume-Analyzer)"><picture>
+<a href="https://github.com/DharanidharKola/TKD-Intelligence-AI"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
-  <img src="./profile/cards/project-1-light.svg" alt="AI-Resume-Analyzer project card" width="100%" />
+  <img src="./profile/cards/project-1-light.svg" alt="TKD-Intelligence-AI project card" width="100%" />
 </picture></a>
 </td><td width="49%">
-<a href="[https://github.com/DharanidharKola/student-doubt-assistant](https://github.com/DharanidharKola/student-doubt-assistant)"><picture>
+<a href="https://github.com/DharanidharKola/student-doubt-assistant"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
   <img src="./profile/cards/project-2-light.svg" alt="student-doubt-assistant project card" width="100%" />
 </picture></a>
 </td></tr><tr><td width="49%">
-<a href="[https://github.com/DharanidharKola/aivoa-ai-complaint-system](https://github.com/DharanidharKola/aivoa-ai-complaint-system)"><picture>
+<a href="https://github.com/DharanidharKola/rag-pinecone-groq"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg">
-  <img src="./profile/cards/project-3-light.svg" alt="aivoa-ai-complaint-system project card" width="100%" />
+  <img src="./profile/cards/project-3-light.svg" alt="rag-pinecone-groq project card" width="100%" />
 </picture></a>
 </td><td width="49%">
-<a href="[https://github.com/DharanidharKola/TKD-Intelligence-AI](https://github.com/DharanidharKola/TKD-Intelligence-AI)"><picture>
+<a href="https://github.com/DharanidharKola/aivoa-ai-complaint-system"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg">
-  <img src="./profile/cards/project-4-light.svg" alt="TKD-Intelligence-AI project card" width="100%" />
+  <img src="./profile/cards/project-4-light.svg" alt="aivoa-ai-complaint-system project card" width="100%" />
 </picture></a>
 </td></tr></table>
 </div>
