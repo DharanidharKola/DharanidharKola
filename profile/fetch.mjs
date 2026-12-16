@@ -46,7 +46,32 @@ const stars = repos.reduce((sum, repo) => sum + repo.stargazerCount, 0);
 const languages = new Map();
 for (const repo of repos) for (const edge of repo.languages.edges) languages.set(edge.node.name, (languages.get(edge.node.name) || 0) + edge.size);
 const languageTotal = [...languages.values()].reduce((a,b) => a+b, 0);
-const languageBreakdown = [...languages.entries()].map(([name,size]) => ({ name, size, percent: languageTotal ? size / languageTotal * 100 : 0, color: '#8B5CF6' })).sort((a,b) => b.size-a.size);
+
+const languageColors = {
+  "Python": "#3572A5",
+  "JavaScript": "#F1E05A",
+  "TypeScript": "#3178C6",
+  "Jupyter Notebook": "#DA5B0B",
+  "HTML": "#E34C26",
+  "CSS": "#563D7C",
+  "Java": "#B07219",
+  "C": "#555555",
+  "C++": "#F34B7D",
+  "C#": "#178600",
+  "Go": "#00ADD8",
+  "Shell": "#89E051",
+  "PHP": "#4F5D95",
+  "Ruby": "#701516"
+};
+
+const languageBreakdown = [...languages.entries()]
+  .map(([name, size]) => ({
+    name,
+    size,
+    percent: languageTotal ? (size / languageTotal) * 100 : 0,
+    color: languageColors[name] || "#8B5CF6"
+  }))
+  .sort((a, b) => b.size - a.size);
 const commits = repos.flatMap(r => (r.defaultBranchRef?.target?.history?.nodes || []).map(c => ({ ...c, repository: r.name }))).sort((a,b) => b.committedDate.localeCompare(a.committedDate)).slice(0,20);
 const result = {
   fetchedAt: new Date().toISOString(),

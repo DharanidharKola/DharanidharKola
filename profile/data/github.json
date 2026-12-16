@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T06:41:24.055Z",
+  "fetchedAt": "2026-12-16T09:55:39.306Z",
   "profile": {
     "login": "DharanidharKola",
     "name": "Dharanidhar Kola",
@@ -7,7 +7,7 @@
     "followers": 0
   },
   "contributions": {
-    "totalContributions": 63,
+    "totalContributions": 72,
     "weeks": [
       {
         "contributionDays": [
@@ -2046,15 +2046,15 @@
           },
           {
             "date": "2026-12-16",
-            "contributionCount": 0,
-            "color": "#ebedf0"
+            "contributionCount": 9,
+            "color": "#216e39"
           }
         ]
       }
     ]
   },
   "counts": {
-    "commits": 54,
+    "commits": 63,
     "pullRequests": 0,
     "issues": 0,
     "stars": 0,
@@ -2065,35 +2065,41 @@
     {
       "name": "Jupyter Notebook",
       "size": 1057105,
-      "percent": 82.83859754157584,
-      "color": "#8B5CF6"
+      "percent": 81.1347762683245,
+      "color": "#DA5B0B"
     },
     {
       "name": "Python",
       "size": 173241,
-      "percent": 13.575795665236793,
-      "color": "#8B5CF6"
+      "percent": 13.2965691918029,
+      "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "size": 42287,
-      "percent": 3.3137633198600116,
-      "color": "#8B5CF6"
+      "size": 65848,
+      "percent": 5.053956558446542,
+      "color": "#F1E05A"
+    },
+    {
+      "name": "HTML",
+      "size": 3597,
+      "percent": 0.27607644485378774,
+      "color": "#E34C26"
     },
     {
       "name": "CSS",
       "size": 3109,
-      "percent": 0.24363256228734065,
-      "color": "#8B5CF6"
-    },
-    {
-      "name": "HTML",
-      "size": 360,
-      "percent": 0.02821091104002658,
-      "color": "#8B5CF6"
+      "percent": 0.2386215365722619,
+      "color": "#563D7C"
     }
   ],
   "repositories": [
+    {
+      "name": "DharanidharKola",
+      "url": "https://github.com/DharanidharKola/DharanidharKola",
+      "stars": 0,
+      "language": "JavaScript"
+    },
     {
       "name": "rag-pinecone-groq",
       "url": "https://github.com/DharanidharKola/rag-pinecone-groq",
@@ -2117,12 +2123,6 @@
       "url": "https://github.com/DharanidharKola/TKD-Intelligence-AI",
       "stars": 0,
       "language": "Python"
-    },
-    {
-      "name": "DharanidharKola",
-      "url": "https://github.com/DharanidharKola/DharanidharKola",
-      "stars": 0,
-      "language": "Other"
     },
     {
       "name": "deep-financial-research-agent",
@@ -2175,6 +2175,62 @@
   ],
   "recentCommits": [
     {
+      "oid": "5ac7d114347304010c2e6f9f8c0abf3e7bc2fa42",
+      "messageHeadline": "Update profile cards with terminal-style headings",
+      "committedDate": "2026-12-16T09:18:29Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/5ac7d114347304010c2e6f9f8c0abf3e7bc2fa42",
+      "repository": "DharanidharKola"
+    },
+    {
+      "oid": "975c2b692ea471dbba9aed21d0a4e92d29207637",
+      "messageHeadline": "chore: refresh animated profile cards",
+      "committedDate": "2026-12-16T09:10:44Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/975c2b692ea471dbba9aed21d0a4e92d29207637",
+      "repository": "DharanidharKola"
+    },
+    {
+      "oid": "c71aaaac3fd597fcc3af7e52a0a06ca46ec0b4ce",
+      "messageHeadline": "Merge remote profile card updates",
+      "committedDate": "2026-12-16T09:10:05Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/c71aaaac3fd597fcc3af7e52a0a06ca46ec0b4ce",
+      "repository": "DharanidharKola"
+    },
+    {
+      "oid": "30b563f4a154381e70391c41aca187a3ccd6cda7",
+      "messageHeadline": "update profile cards to use new colors and styles",
+      "committedDate": "2026-12-16T09:05:44Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/30b563f4a154381e70391c41aca187a3ccd6cda7",
+      "repository": "DharanidharKola"
+    },
+    {
+      "oid": "b15446b58463262e0c8b09d00bf0bde9a65c232f",
+      "messageHeadline": "chore: refresh animated profile cards",
+      "committedDate": "2026-12-16T08:39:15Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/b15446b58463262e0c8b09d00bf0bde9a65c232f",
+      "repository": "DharanidharKola"
+    },
+    {
+      "oid": "b66dfd1a19d7e499a0c7ce10b702f1250934ef1a",
+      "messageHeadline": "Update animated GitHub profile project",
+      "committedDate": "2026-12-16T08:38:23Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/b66dfd1a19d7e499a0c7ce10b702f1250934ef1a",
+      "repository": "DharanidharKola"
+    },
+    {
+      "oid": "713dc8d9207578f3072ec6d6e25dc1bcd43eb457",
+      "messageHeadline": "Remove name header from README",
+      "committedDate": "2026-12-16T07:27:47Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/713dc8d9207578f3072ec6d6e25dc1bcd43eb457",
+      "repository": "DharanidharKola"
+    },
+    {
+      "oid": "3719f47c5665d04fb5be940b3f501e070e171ddd",
+      "messageHeadline": "Update terminal-style profile headings",
+      "committedDate": "2026-12-16T07:24:14Z",
+      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/3719f47c5665d04fb5be940b3f501e070e171ddd",
+      "repository": "DharanidharKola"
+    },
+    {
       "oid": "7f2ae06dfd4554df8c3ea9e740bda2d01ca18071",
       "messageHeadline": "Merge branch 'main' of https://github.com/DharanidharKola/AI-Resume-A…",
       "committedDate": "2026-12-15T10:43:00Z",
@@ -2208,62 +2264,6 @@
       "committedDate": "2026-12-15T09:54:05Z",
       "url": "https://github.com/DharanidharKola/AI-Resume-Analyzer/commit/dac43e458c0644449bf320d0e5a0ef5bfbc035b3",
       "repository": "AI-Resume-Analyzer"
-    },
-    {
-      "oid": "18e341e2dd06006ed491295f83ce8e4b2dfffe12",
-      "messageHeadline": "Update LinkedIn link and formatting in README",
-      "committedDate": "2026-12-14T10:04:01Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/18e341e2dd06006ed491295f83ce8e4b2dfffe12",
-      "repository": "DharanidharKola"
-    },
-    {
-      "oid": "85a28a44f9303aef6f751ade804bcaedaa9adb7e",
-      "messageHeadline": "Fix LinkedIn link in README",
-      "committedDate": "2026-12-14T10:03:18Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/85a28a44f9303aef6f751ade804bcaedaa9adb7e",
-      "repository": "DharanidharKola"
-    },
-    {
-      "oid": "2f7015d7daac383e0ac5ff436094da0df1d85ada",
-      "messageHeadline": "Add SurrealDB badge to README",
-      "committedDate": "2026-12-14T10:01:36Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/2f7015d7daac383e0ac5ff436094da0df1d85ada",
-      "repository": "DharanidharKola"
-    },
-    {
-      "oid": "fba34063fc27095282a229d60753bb9727640bf5",
-      "messageHeadline": "Update README.md",
-      "committedDate": "2026-12-14T09:59:51Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/fba34063fc27095282a229d60753bb9727640bf5",
-      "repository": "DharanidharKola"
-    },
-    {
-      "oid": "b6f4c94f59994c587ef5a8d1aed88476a1c09196",
-      "messageHeadline": "Refactor tech stack badges in README.md",
-      "committedDate": "2026-12-14T09:58:58Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/b6f4c94f59994c587ef5a8d1aed88476a1c09196",
-      "repository": "DharanidharKola"
-    },
-    {
-      "oid": "de2a2c25584c984bcffe16cc30d1d0a187e7f93a",
-      "messageHeadline": "Fix HTML entities in README.md",
-      "committedDate": "2026-12-14T09:57:17Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/de2a2c25584c984bcffe16cc30d1d0a187e7f93a",
-      "repository": "DharanidharKola"
-    },
-    {
-      "oid": "7808768123ba4aaf4223728d9e101d6435133b7c",
-      "messageHeadline": "Fix badge links and formatting in README",
-      "committedDate": "2026-12-14T09:54:41Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/7808768123ba4aaf4223728d9e101d6435133b7c",
-      "repository": "DharanidharKola"
-    },
-    {
-      "oid": "993f048d124ac83d8380bf1aa4c2cff992cb51a6",
-      "messageHeadline": "Remove featured projects from README",
-      "committedDate": "2026-12-14T09:47:35Z",
-      "url": "https://github.com/DharanidharKola/DharanidharKola/commit/993f048d124ac83d8380bf1aa4c2cff992cb51a6",
-      "repository": "DharanidharKola"
     },
     {
       "oid": "0fc7b4bef7d683d150163ff0bace650464d8cad9",

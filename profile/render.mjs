@@ -53,12 +53,49 @@ function squareGrid(x,y,cols,rows,size,gap,fn){let s='',i=0;for(let r=0;r<rows;r
 const glyphs={D:['11110','10001','10001','10001','10001','10001','11110'],H:['10001','10001','10001','11111','10001','10001','10001'],A:['01110','10001','10001','11111','10001','10001','10001'],R:['11110','10001','10001','11110','10100','10010','10001'],N:['10001','11001','10101','10011','10001','10001','10001'],I:['11111','00100','00100','00100','00100','00100','11111'],K:['10001','10010','10100','11000','10100','10010','10001'],O:['01110','10001','10001','10001','10001','10001','01110'],L:['10000','10000','10000','10000','10000','10000','11111'], ' ':['00000','00000','00000','00000','00000','00000','00000']};
 function pixelName(name,x,y,size,c){let s='',cursor=x;for(const ch of name.toUpperCase()){const g=glyphs[ch]||glyphs[' '];for(let r=0;r<7;r++)for(let col=0;col<5;col++)if(g[r][col]==='1')s+=rect(cursor+col*size,y+r*size,size-2,size-2,c.squares[3],2,'sq').replace('class="sq"',`class="sq" style="--i:${r*5+col+cursor}"`);cursor+=6*size;}return s;}
 let avatarCells = null;
-try { if (sharp) { const avatarPath = resolve(root, config.avatarFile || 'profile/avatar.jpg'); let raw; try { raw = await readFile(avatarPath); } catch { const response = await fetch(config.avatarUrl); if (response.ok) raw = Buffer.from(await response.arrayBuffer()); } if (raw) { const { data, info } = await sharp(raw).resize(40,40,{fit:'cover',position:'attention'}).removeAlpha().raw().toBuffer({resolveWithObject:true}); avatarCells = Array.from({length:1600},(_,i)=>{const r=data[i*info.channels],g=data[i*info.channels+1],b=data[i*info.channels+2],lum=(r+g+b)/3; return lum<55?4:lum<105?3:lum<155?2:lum<205?1:0;}); } } } catch (error) { console.warn(`Avatar processing skipped: ${error.message}`); }
+
+try {
+  if (sharp) {
+    const avatarPath = resolve(root, config.avatarFile || 'profile/avatar.png');
+    let raw;
+
+    try {
+      raw = await readFile(avatarPath);
+    } catch {
+      const response = await fetch(config.avatarUrl);
+      if (response.ok) raw = Buffer.from(await response.arrayBuffer());
+    }
+
+    if (raw) {
+      const { data, info } = await sharp(raw)
+        .resize(72, 72, { fit: 'cover', position: 'attention' })
+        .normalise()
+        .linear(1.3, -38)
+        .removeAlpha()
+        .raw()
+        .toBuffer({ resolveWithObject: true });
+
+      avatarCells = Array.from({ length: 5184 }, (_, i) => {
+        const r = data[i * info.channels];
+        const g = data[i * info.channels + 1];
+        const b = data[i * info.channels + 2];
+        const lum = (r + g + b) / 3;
+
+        return lum < 45 ? 4 :
+               lum < 90 ? 3 :
+               lum < 140 ? 2 :
+               lum < 195 ? 1 : 0;
+      });
+    }
+  }
+} catch (error) {
+  console.warn(`Avatar processing skipped: ${error.message}`);
+}
 function cardHeader(t){const c=themes[t],w=1280,h=420;let s=svgStart(w,h,t,'Pixel-square profile header');
  // The source avatar is cropped and sampled into a 40x40 square mosaic with sharp when available. Offline builds use a deterministic portrait-style fallback.
- const mosaic=squareGrid(54,42,40,40,7,2,(r,col,i)=>avatarCells ? c.squares[t==='light'?Math.max(0,4-avatarCells[i]):avatarCells[i]] : (()=>{const nx=(col-19.5)/18,ny=(r-19.5)/19;const head=(nx*nx+ny*ny<.78 && ny<.78 && ny>-.9);const eyes=(r>=16&&r<=18&&((col>=12&&col<=14)||(col>=25&&col<=27)));const mouth=(r>=27&&r<=29&&col>=16&&col<=23);if(eyes||mouth)return c.squares[4];if(head)return c.squares[1+((r*3+col*5)%4)];return c.bg;})());
- s+=label(54,390,'40 × 40 CONTRIBUTION PORTRAIT',12,500,'secondary');s+=mosaic;
- s+=pixelName(config.name,430,80,10,c);s+=label(435,200,config.role,20,500);s+=label(435,236,config.location,17,400,'secondary');
+ const mosaic=squareGrid(54,42,72,72,4,1,(r,col,i)=>avatarCells ? c.squares[t === 'light' ? avatarCells[i] : 4 - avatarCells[i]] : (()=>{const nx=(col-19.5)/18,ny=(r-19.5)/19;const head=(nx*nx+ny*ny<.78 && ny<.78 && ny>-.9);const eyes=(r>=16&&r<=18&&((col>=12&&col<=14)||(col>=25&&col<=27)));const mouth=(r>=27&&r<=29&&col>=16&&col<=23);if(eyes||mouth)return c.squares[4];if(head)return c.squares[1+((r*3+col*5)%4)];return c.bg;})());
+ s+=mosaic;
+ s+=pixelName(config.name,430,80,8,c);s+=label(435,200,config.role,20,500);s+=label(435,236,config.location,17,400,'secondary');
  s += label(435, 270, '$ whoami', 17, 600);
  s+=label(435,295,'BUILDING WITH SMALL SQUARES, SHIPPING BIG IDEAS.',13,600,'secondary');
  // randomized contribution-style field behind name; restrained to avoid obscuring the pixel lettering.
@@ -69,7 +106,59 @@ function cardAbout(t){const c=themes[t];let s=svgStart(1280,280,t,'About me comm
 const iconMap={'Python':'python','LangChain':'langchain','LangGraph':'graphql','CrewAI':'crewai','RAG':'openai','Groq':'groq','AWS Bedrock':'amazonaws','LLaMA':'meta','Pinecone':'pinecone','FAISS':'facebook','FastAPI':'fastapi','Streamlit':'streamlit','PostgreSQL':'postgresql','MySQL':'mysql','SurrealDB':'surrealdb','Scikit-learn':'scikitlearn'};
 function cardStack(t){const c=themes[t],cols=8,rows=Math.ceil(config.stack.length/cols);let s=svgStart(1280,160+rows*94,t,'Technology stack');s+=label(42,45,'$ tech-stack --list',17,600);config.stack.forEach((name,i)=>{const x=42+(i%cols)*151,y=68+Math.floor(i/cols)*94;const hue=c.squares[2];s+=rect(x,y,137,76,c.border,10,'sq').replace('class="sq"',`class="sq" style="--i:${i*3}"`);const key=iconMap[name];const logo=simpleIcons?.[`si${key?.charAt(0).toUpperCase()}${key?.slice(1)}`];if(logo?.path) s+=`<path d="${logo.path}" fill="${c.text}" transform="translate(${x+17} ${y+16}) scale(.9)"/>`; else {s+=rect(x+12,y+12,34,34,hue,7);s+=label(x+18,y+35,(name.slice(0,2)).toUpperCase(),12,700);}s+=label(x+12,y+63,name,12,600);});return s+end();}
 function cardStats(t){const c=themes[t];let s=svgStart(630,330,t,'GitHub statistics');s+=label(30,42,'$ github stats --all',16,600);if(sample)s+=label(480,42,'SAMPLE DATA',10,600,'secondary');const items=[['COMMITS',counts.commits],['PULL REQUESTS',counts.pullRequests],['ISSUES',counts.issues],['STARS',counts.stars],['REPOS',counts.repositories]];items.forEach(([n,v],i)=>{const x=30+i*118;const height=30+Math.log10(Math.max(0,v)+1)*45;for(let k=0;k<Math.ceil(height/15);k++)s+=rect(x,248-k*17,70,13,c.squares[Math.min(4,1+k%4)],2,'tower').replace('class="tower"',`class="tower" style="--i:${i*4+k}"`);s+=label(x,215-height,String(v),18,700);s+=label(x,275,n,10,500,'secondary');});return s+end();}
-function cardLanguages(t){const c=themes[t];let s=svgStart(630,330,t,'Programming languages');s+=label(30,42,'$ language --breakdown',16,600);if(sample)s+=label(480,42,'SAMPLE DATA',10,600,'secondary');let cells=Math.round(langs.reduce((a,l)=>a+l.percent,0));let colors=langs.map((l,i)=>({n:l.name,p:l.percent,col:l.color||c.squares[Math.min(4,i+1)]}));let grid='';for(let i=0;i<100;i++){let acc=0,col=c.squares[0];for(const l of colors){acc+=l.p;if(i<Math.round(acc)){col=l.col;break;}}grid+=rect(32+(i%10)*19,70+Math.floor(i/10)*19,14,14,col,2,'sq').replace('class="sq"',`class="sq" style="--i:${i}"`);}s+=grid;colors.forEach((l,i)=>{const x=270+(i%2)*170,y=95+Math.floor(i/2)*48;s+=rect(x,y-10,10,10,l.col,2);s+=label(x+18,y,l.n,12,500);s+=label(x+18,y+16,`${l.p.toFixed(1)}%`,10,400,'secondary');});return s+end();}
+
+function cardLanguages(t) {
+  const c = themes[t];
+  let s = svgStart(630, 330, t, 'Programming languages');
+
+  s += label(30, 42, '$ language --breakdown', 16, 600);
+
+  if (sample) {
+    s += label(480, 42, 'SAMPLE DATA', 10, 600, 'secondary');
+  }
+
+  const total = langs.reduce((sum, l) => sum + l.percent, 0);
+
+  // Overall language distribution bar
+  let barX = 32;
+  const barY = 75;
+  const barWidth = 566;
+  const barHeight = 20;
+
+  langs.forEach((lang, i) => {
+    const width = (lang.percent / total) * barWidth;
+
+    s += rect(
+      barX,
+      barY,
+      width,
+      barHeight,
+      lang.color || c.squares[Math.min(4, i + 1)],
+      3
+    );
+
+    barX += width;
+  });
+
+  // Individual language rows
+  langs.forEach((lang, i) => {
+    const y = 132 + i * 38;
+    const color = lang.color || c.squares[Math.min(4, i + 1)];
+    const width = Math.max(0, (lang.percent / 100) * 310);
+
+    s += rect(32, y - 11, 11, 11, color, 3);
+    s += label(54, y, lang.name, 13, 500);
+
+    s += rect(220, y - 9, 310, 9, c.border, 4);
+    if (width > 0) {
+      s += rect(220, y - 9, width, 9, color, 4);
+    }
+
+    s += label(545, y, `${lang.percent.toFixed(1)}%`, 12, 600);
+  });
+
+  return s + end();
+}
 function cardStreak(t){const c=themes[t];let s=svgStart(1280,310,t,'Contribution calendar and streak');s+=label(35,42,'$ git contributions --year',16,600);const days=weeks.slice(-364);const cell=12,gap=4;days.forEach((d,i)=>{const x=35+Math.floor(i/7)*(cell+gap),y=72+(i%7)*(cell+gap);const n=d.contributionCount||0;const idx=n===0?0:Math.min(4,Math.ceil(Math.log2(n+1)));s+=rect(x,y,cell,cell,c.squares[idx],2,'sq').replace('class="sq"',`class="sq" style="--i:${i}"`);});const total=github?.contributions?.totalContributions??days.reduce((a,d)=>a+(d.contributionCount||0),0);const sorted=[...days].sort((a,b)=>a.date.localeCompare(b.date));let best=0,bestEnd='',run=0,runStart='',bestStart='';for(const d of sorted){if((d.contributionCount||0)>0){if(run===0)runStart=d.date;run++;if(run>best){best=run;bestStart=runStart;bestEnd=d.date;}}else run=0;}let current=0,currentStart='';for(let i=sorted.length-1;i>=0;i--){if((sorted[i].contributionCount||0)>0){current++;currentStart=sorted[i].date;}else if(i!==sorted.length-1)break;}s+=label(900,105,String(total),42,700);s+=label(900,132,'TOTAL CONTRIBUTIONS',12,500,'secondary');s+=label(900,185,String(current),28,700);s+=label(900,208,`CURRENT STREAK · ${currentStart||'—'}`,11,500,'secondary');s+=label(900,255,String(best),25,700);s+=label(900,278,`LONGEST · ${bestStart||'—'} → ${bestEnd||'—'}`,10,500,'secondary');if(sample)s+=label(1090,42,'SAMPLE DATA',10,600,'secondary');return s+end();}
 function cardProjectHeading(t){let s=svgStart(1280,82,t,'Selected projects');s+=label(35,52,'$ projects --featured',20,700);return s+end();}
 function cardProject(p,t,i){const c=themes[t];let s=svgStart(630,220,t,p.name);s+=label(25,40,p.name,18,700);s+=label(25,78,p.description,12,400,'secondary');s+=rect(25,105,9,9,p.language==='Python'?'#3572A5':'#F1E05A',4);s+=label(43,115,p.language,12,600);p.tags.slice(0,3).forEach((tag,j)=>{const x=25+j*145;s+=rect(x,145,130,29,c.border,7);s+=label(x+10,164,tag,11,500);});s+=label(25,195,'OPEN REPOSITORY  ↗',10,600,'secondary');return s+end();}
