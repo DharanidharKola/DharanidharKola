@@ -1,93 +1,85 @@
-<p align="center">
-  <img src="./github-banner.png.png" width="100%" alt="Dharanidhar Kola - Generative AI Engineer">
-</p>
+# Dharanidhar Kola
 
-# Hi, I'm Dharanidhar Kola 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
+  <img src="./profile/cards/header-light.svg" alt="Pixel-art profile header" width="100%" />
+</picture>
 
-### Generative AI Engineer | Agentic AI | LLM Applications
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
+  <img src="./profile/cards/about-light.svg" alt="About me as a git commit log" width="100%" />
+</picture>
 
-I am a Generative AI and Data Science professional passionate about building intelligent applications using Large Language Models, Retrieval-Augmented Generation (RAG), and Agentic AI systems.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg">
+  <img src="./profile/cards/stack-light.svg" alt="Technology stack displayed as square tiles" width="100%" />
+</picture>
 
-I enjoy developing AI-powered solutions, designing multi-agent workflows, integrating LLMs with external tools, and building practical applications using Python.
+<div align="center">
+<table><tr><td width="49%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
+  <img src="./profile/cards/stats-light.svg" alt="GitHub statistics towers" width="100%" />
+</picture>
+</td><td width="49%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
+  <img src="./profile/cards/languages-light.svg" alt="Programming language contribution grid" width="100%" />
+</picture>
+</td></tr></table>
+</div>
 
-- 🔭 Exploring Agentic AI, Multi-Agent Systems, and Advanced RAG
-- 🧠 Interested in LLM Applications and Intelligent Automation
-- 🛠️ Working with LangChain, LangGraph, CrewAI, and FastAPI
-- 📚 Learning scalable AI application development and LLM evaluation
-- 💬 Ask me about Python, RAG, LangChain, LangGraph, and Generative AI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
+  <img src="./profile/cards/streak-light.svg" alt="Contribution calendar and profile totals" width="100%" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projectsHeading-dark.svg">
+  <img src="./profile/cards/projectsHeading-light.svg" alt="Selected projects heading" width="100%" />
+</picture>
 
-## 💻 Tech Stack
+<div align="center">
+<table><tr><td width="49%">
+<a href="[https://github.com/DharanidharKola/AI-Resume-Analyzer](https://github.com/DharanidharKola/AI-Resume-Analyzer)"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
+  <img src="./profile/cards/project-1-light.svg" alt="AI-Resume-Analyzer project card" width="100%" />
+</picture></a>
+</td><td width="49%">
+<a href="[https://github.com/DharanidharKola/student-doubt-assistant](https://github.com/DharanidharKola/student-doubt-assistant)"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
+  <img src="./profile/cards/project-2-light.svg" alt="student-doubt-assistant project card" width="100%" />
+</picture></a>
+</td></tr><tr><td width="49%">
+<a href="[https://github.com/DharanidharKola/aivoa-ai-complaint-system](https://github.com/DharanidharKola/aivoa-ai-complaint-system)"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg">
+  <img src="./profile/cards/project-3-light.svg" alt="aivoa-ai-complaint-system project card" width="100%" />
+</picture></a>
+</td><td width="49%">
+<a href="[https://github.com/DharanidharKola/TKD-Intelligence-AI](https://github.com/DharanidharKola/TKD-Intelligence-AI)"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg">
+  <img src="./profile/cards/project-4-light.svg" alt="TKD-Intelligence-AI project card" width="100%" />
+</picture></a>
+</td></tr></table>
+</div>
 
-### Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+<div align="center">
+<table><tr><td width="23%"><a href="https://www.instagram.com/dharanidhar_gks/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg">
+  <img src="./profile/cards/link-1-light.svg" alt="Instagram link card" width="100%" />
+</picture></a></td><td width="23%"><a href="https://github.com/DharanidharKola"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg">
+  <img src="./profile/cards/link-2-light.svg" alt="GitHub link card" width="100%" />
+</picture></a></td><td width="23%"><a href="https://www.linkedin.com/in/dharanidharkola/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg">
+  <img src="./profile/cards/link-3-light.svg" alt="LinkedIn link card" width="100%" />
+</picture></a></td><td width="23%"><a href="mailto:dharanidhar2321@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg">
+  <img src="./profile/cards/link-4-light.svg" alt="Email link card" width="100%" />
+</picture></a></td></tr></table>
+</div>
 
-### Generative AI & Agentic AI
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge&logo=graphql&logoColor=white" />
-  <img src="https://img.shields.io/badge/CrewAI-5A3FFF?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLaMA-0467DF?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-7B2CBF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-008080?style=for-the-badge" />
-</p>
-
-### Vector Databases
-<p>
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-1877F2?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SurrealDB-FF00A0?style=for-the-badge&logo=surrealdb&logoColor=pink" />
-</p>
-
-### Backend & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</p>
-
-### Databases
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### Data Science & Analytics
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
-
-### Development Tools & Deployment
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
-</p>
-
----
-
-
-## 🎯 Current Focus
-
-- Building practical Agentic AI applications
-- Exploring advanced RAG architectures
-- Developing tool-using AI agents
-- Improving LLM application reliability and evaluation
-- Deploying scalable AI applications
-
----
-
-## 🤝 Let's Connect
-
-- GitHub: [DharanidharKola](https://github.com/DharanidharKola)
-- LinkedIn: [Dharanidhar Kola](https://www.linkedin.com/in/dharanidharkola/)
-
-I'm always interested in collaborating on Generative AI, Agentic AI, and open-source projects.
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg">
+  <img src="./profile/cards/footer-light.svg" alt="Git push completion footer" width="100%" />
+</picture>
