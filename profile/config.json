@@ -1,0 +1,98 @@
+{
+"githubUsername": "DharanidharKola",
+"name": "KDR",
+"fullName": "Dharanidhar Kola",
+"role": "Generative AI Engineer | Agentic AI | RAG",
+"location": "Hyderabad, India",
+"avatarUrl": "[https://github.com/DharanidharKola.png](https://github.com/DharanidharKola.png)",
+"about": [
+{
+"message": "Building practical RAG and Agentic AI applications",
+"date": "today"
+},
+{
+"message": "Exploring advanced RAG, LangGraph and multi-agent workflows",
+"date": "this week"
+},
+{
+"message": "Built AI-powered resume analysis and student doubt-solving applications",
+"date": "last month"
+},
+{
+"message": "Started my journey with Python and Data Science",
+"date": "2024"
+}
+],
+"stack": [
+"Python",
+"LangChain",
+"LangGraph",
+"CrewAI",
+"RAG",
+"Groq",
+"AWS Bedrock",
+"LLaMA",
+"Pinecone",
+"FAISS",
+"FastAPI",
+"Streamlit",
+"PostgreSQL",
+"MySQL",
+"SurrealDB",
+"Scikit-learn"
+],
+"projects": [
+{
+"name": "AI-Resume-Analyzer",
+"url": "[https://github.com/DharanidharKola/AI-Resume-Analyzer](https://github.com/DharanidharKola/AI-Resume-Analyzer)",
+"description": "AI-powered resume analysis and job description matching application.",
+"language": "Python",
+"tags": ["FastAPI", "NLP", "AI"]
+},
+{
+"name": "student-doubt-assistant",
+"url": "[https://github.com/DharanidharKola/student-doubt-assistant](https://github.com/DharanidharKola/student-doubt-assistant)",
+"description": "Answers student questions from uploaded PDFs using RAG.",
+"language": "Python",
+"tags": ["RAG", "Pinecone", "Streamlit"]
+},
+{
+"name": "aivoa-ai-complaint-system",
+"url": "[https://github.com/DharanidharKola/aivoa-ai-complaint-system](https://github.com/DharanidharKola/aivoa-ai-complaint-system)",
+"description": "AI-assisted complaint management with workflow automation.",
+"language": "Python",
+"tags": ["LangGraph", "FastAPI", "PostgreSQL"]
+},
+{
+"name": "TKD-Intelligence-AI",
+"url": "[https://github.com/DharanidharKola/TKD-Intelligence-AI](https://github.com/DharanidharKola/TKD-Intelligence-AI)",
+"description": "AI application focused on Taekwondo training and management.",
+"language": "Python",
+"tags": ["Taekwondo", "AI", "Training"]
+}
+],
+"links": [
+  {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/dharanidhar_gks/",
+    "icon": "instagram"
+  },
+  {
+    "label": "GitHub",
+    "url": "https://github.com/DharanidharKola",
+    "icon": "github"
+  },
+  {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/dharanidharkola/",
+    "icon": "linkedin"
+  },
+  {
+    "label": "Email",
+    "url": "mailto:dharanidhar2321@gmail.com",
+    "icon": "mail"
+  }
+],
+"accent": "red",
+"avatarFile": "profile/avatar.jpg"
+}
