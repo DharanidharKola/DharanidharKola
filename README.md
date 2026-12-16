@@ -16,17 +16,22 @@
 </picture>
 
 <div align="center">
-<table><tr><td width="49%">
+<table>
+<tr>
+<td width="49%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
   <img src="./profile/cards/stats-light.svg" alt="GitHub statistics towers" width="100%" />
 </picture>
-</td><td width="49%">
+</td>
+<td width="49%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
   <img src="./profile/cards/languages-light.svg" alt="Programming language contribution grid" width="100%" />
 </picture>
-</td></tr></table>
+</td>
+</tr>
+</table>
 </div>
 
 <picture>
@@ -40,43 +45,82 @@
 </picture>
 
 <div align="center">
-<table><tr><td width="49%">
-<a href="https://github.com/DharanidharKola/TKD-Intelligence-AI"><picture>
+<table>
+<tr><td width="50%">
+<a href="https://github.com/DharanidharKola/TKD-Intelligence-AI">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
   <img src="./profile/cards/project-1-light.svg" alt="TKD-Intelligence-AI project card" width="100%" />
-</picture></a>
-</td><td width="49%">
-<a href="https://github.com/DharanidharKola/student-doubt-assistant"><picture>
+</picture>
+</a>
+</td><td width="50%">
+<a href="https://github.com/DharanidharKola/student-doubt-assistant">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
   <img src="./profile/cards/project-2-light.svg" alt="student-doubt-assistant project card" width="100%" />
-</picture></a>
-</td></tr><tr><td width="49%">
-<a href="https://github.com/DharanidharKola/rag-pinecone-groq"><picture>
+</picture>
+</a>
+</td></tr>
+<tr><td width="50%">
+<a href="https://github.com/DharanidharKola/rag-pinecone-groq">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg">
   <img src="./profile/cards/project-3-light.svg" alt="rag-pinecone-groq project card" width="100%" />
-</picture></a>
-</td><td width="49%">
-<a href="https://github.com/DharanidharKola/aivoa-ai-complaint-system"><picture>
+</picture>
+</a>
+</td><td width="50%">
+<a href="https://github.com/DharanidharKola/aivoa-ai-complaint-system">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg">
   <img src="./profile/cards/project-4-light.svg" alt="aivoa-ai-complaint-system project card" width="100%" />
-</picture></a>
-</td></tr></table>
+</picture>
+</a>
+</td></tr>
+<tr><td width="50%">
+<a href="https://github.com/DharanidharKola/deep-financial-research-agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-5-dark.svg">
+  <img src="./profile/cards/project-5-light.svg" alt="deep-financial-research-agent project card" width="100%" />
+</picture>
+</a>
+</td><td width="50%"></td></tr>
+</table>
 </div>
 
 <div align="center">
-<table><tr><td width="23%"><a href="https://www.instagram.com/dharanidhar_gks/"><picture>
+<table>
+<tr>
+<td width="23%">
+<a href="https://www.instagram.com/dharanidhar_gks/">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg">
   <img src="./profile/cards/link-1-light.svg" alt="Instagram link card" width="100%" />
-</picture></a></td><td width="23%"><a href="https://github.com/DharanidharKola"><picture>
+</picture>
+</a>
+</td><td width="23%">
+<a href="https://github.com/DharanidharKola">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg">
   <img src="./profile/cards/link-2-light.svg" alt="GitHub link card" width="100%" />
-</picture></a></td><td width="23%"><a href="https://www.linkedin.com/in/dharanidharkola/"><picture>
+</picture>
+</a>
+</td><td width="23%">
+<a href="https://www.linkedin.com/in/dharanidharkola/">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg">
   <img src="./profile/cards/link-3-light.svg" alt="LinkedIn link card" width="100%" />
-</picture></a></td><td width="23%"><a href="mailto:dharanidhar2321@gmail.com"><picture>
+</picture>
+</a>
+</td><td width="23%">
+<a href="mailto:dharanidhar2321@gmail.com">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg">
   <img src="./profile/cards/link-4-light.svg" alt="Email link card" width="100%" />
-</picture></a></td></tr></table>
+</picture>
+</a>
+</td>
+</tr>
+</table>
 </div>
 
 <picture>

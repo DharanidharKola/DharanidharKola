@@ -22,7 +22,7 @@ const sample = !github;
 const counts = github?.counts ?? { commits: 38, pullRequests: 4, issues: 7, stars: 12, repositories: 18, followers: 24 };
 const weeks = github?.contributions?.weeks?.flatMap(w => w.contributionDays) ?? Array.from({length:365},(_,i)=>({date:new Date(Date.now()-((364-i)*86400000)).toISOString().slice(0,10),contributionCount:((i*7+i%11)%9===0)?3:((i*13)%5===0?1:0)}));
 const langs = (github?.languages?.length ? github.languages : [{name:'Python',percent:83.12,color:'#3572A5'},{name:'Jupyter Notebook',percent:13.17,color:'#DA5B0B'},{name:'HTML',percent:2.1,color:'#E34C26'},{name:'Other',percent:1.61,color:'#64748B'}]).slice(0,5);
-const projects = config.projects.slice(0,4);
+const projects = config.projects.slice(0,5);
 const fontCandidates = [resolve(root, 'profile/JetBrainsMono-Regular.ttf'), '/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf', '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'];
 let fontPath = '';
 for (const candidate of fontCandidates) { try { await access(candidate); fontPath = candidate; break; } catch {} }
@@ -175,7 +175,73 @@ for(const [theme] of Object.entries(themes)){
 }
 
 const picture=(key,alt,width)=>`<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${key}-dark.svg">\n  <img src="./profile/cards/${key}-light.svg" alt="${esc(alt)}" width="${width}" />\n</picture>`;
-let readme=`# ${config.fullName}\n\n${picture('header','Pixel-art profile header', '100%')}\n\n${picture('about','About me as a git commit log','100%')}\n\n${picture('stack','Technology stack displayed as square tiles','100%')}\n\n<div align="center">\n<table><tr><td width="49%">\n${picture('stats','GitHub statistics towers','100%')}\n</td><td width="49%">\n${picture('languages','Programming language contribution grid','100%')}\n</td></tr></table>\n</div>\n\n${picture('streak','Contribution calendar and profile totals','100%')}\n\n${picture('projectsHeading','Selected projects heading','100%')}\n\n<div align="center">\n<table><tr><td width="49%">\n<a href="${projects[0].url}">${picture('project-1',projects[0].name+' project card','100%')}</a>\n</td><td width="49%">\n<a href="${projects[1].url}">${picture('project-2',projects[1].name+' project card','100%')}</a>\n</td></tr><tr><td width="49%">\n<a href="${projects[2].url}">${picture('project-3',projects[2].name+' project card','100%')}</a>\n</td><td width="49%">\n<a href="${projects[3].url}">${picture('project-4',projects[3].name+' project card','100%')}</a>\n</td></tr></table>\n</div>\n\n<div align="center">\n<table><tr>${config.links.map((l,i)=>`<td width="23%">${l.url?`<a href="${l.url}">`:''}${picture(`link-${i+1}`,`${l.label} link card`,'100%')}${l.url?'</a>':''}</td>`).join('')}</tr></table>\n</div>\n\n${picture('footer','Git push completion footer','100%')}\n`;
-if(sample) readme += '\n<!-- Statistics and language cards currently show labelled sample data. Run with GITHUB_TOKEN to replace them with live public GitHub data. -->\n';
-await writeFile(resolve(root,'README.md'),readme);
-console.log(`Rendered ${all.length} SVG cards (light and dark) and README.md${sample?' using sample data':''}.`);
+
+
+let readme = `# ${config.fullName}
+
+${picture('header', 'Pixel-art profile header', '100%')}
+
+${picture('about', 'About me as a git commit log', '100%')}
+
+${picture('stack', 'Technology stack displayed as square tiles', '100%')}
+
+<div align="center">
+<table>
+<tr>
+<td width="49%">
+${picture('stats', 'GitHub statistics towers', '100%')}
+</td>
+<td width="49%">
+${picture('languages', 'Programming language contribution grid', '100%')}
+</td>
+</tr>
+</table>
+</div>
+
+${picture('streak', 'Contribution calendar and profile totals', '100%')}
+
+${picture('projectsHeading', 'Selected projects heading', '100%')}
+
+<div align="center">
+<table>
+${Array.from(
+  { length: Math.ceil(projects.length / 2) },
+  (_, row) => `<tr>${
+    projects.slice(row * 2, row * 2 + 2).map((p, col) => {
+      const i = row * 2 + col;
+      return `<td width="50%">
+<a href="${p.url}">
+${picture(`project-${i + 1}`, p.name + ' project card', '100%')}
+</a>
+</td>`;
+    }).join('')
+  }${
+    projects.length % 2 && row === Math.ceil(projects.length / 2) - 1
+      ? '<td width="50%"></td>'
+      : ''
+  }</tr>`
+).join('\n')}
+</table>
+</div>
+
+<div align="center">
+<table>
+<tr>
+${config.links.map((l, i) => `<td width="23%">
+${l.url ? `<a href="${l.url}">` : ''}
+${picture(`link-${i + 1}`, `${l.label} link card`, '100%')}
+${l.url ? '</a>' : ''}
+</td>`).join('')}
+</tr>
+</table>
+</div>
+
+${picture('footer', 'Git push completion footer', '100%')}
+`;
+
+if (sample) {
+  readme += '\n<!-- Statistics and language cards currently show labelled sample data. Run with GITHUB_TOKEN to replace them with live public GitHub data. -->\n';
+}
+
+await writeFile(resolve(root, 'README.md'), readme);
+console.log(`Rendered ${all.length} SVG cards (light and dark) and README.md${sample ? ' using sample data' : ''}.`);
