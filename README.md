@@ -1,3 +1,5 @@
+# Dharanidhar Kola
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
   <img src="./profile/cards/header-light.svg" alt="Pixel-art profile header" width="100%" />

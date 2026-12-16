@@ -1,0 +1,20 @@
+{
+  "name": "github-square-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "preview": "node preview/server.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.33.5",
+    "simple-icons": "13.21.0",
+    "subset-font": "2.2.0"
+  },
+  "allowScripts": {
+    "sharp@0.33.5": true
+  }
+}
