@@ -27,7 +27,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - name: Fetch public GitHub data
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: npm run fetch
       - run: npm run render
       - name: Commit generated cards when changed
