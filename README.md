@@ -88,9 +88,10 @@
 </div>
 
 <div align="center">
-<div align="left" style="padding: 8px 0 12px;">
-<span style="color:#E1141A;">■</span> <strong>connect --social</strong>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/connectHeading-dark.svg">
+  <img src="./profile/cards/connectHeading-light.svg" alt="Social connections heading" width="100%" />
+</picture>
 <table>
 <tr>
 <td width="23%">

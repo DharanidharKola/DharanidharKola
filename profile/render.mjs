@@ -312,9 +312,7 @@ ${picture(`project-${i + 1}`, p.name + ' project card', '100%')}
 </div>
 
 <div align="center">
-<div align="left" style="padding: 8px 0 12px;">
-<span style="color:#E1141A;">■</span> <strong>connect --social</strong>
-</div>
+${picture('connectHeading', 'Social connections heading', '100%')}
 <table>
 <tr>
 ${config.links.map((l, i) => `<td width="23%">
