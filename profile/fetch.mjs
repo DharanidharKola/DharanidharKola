@@ -26,7 +26,7 @@ async function graphql(query, variables = {}) {
 const profileQuery = `query($login:String!, $from:DateTime!, $to:DateTime!) {
   user(login:$login) {
     name login url avatarUrl followers { totalCount }
-    contributionsCollection(from:$from,to:$to) {
+    contributionsCollection(from:$from,to:$to,includePrivateContributions:true) {
       totalCommitContributions totalPullRequestContributions totalIssueContributions
       contributionCalendar { totalContributions weeks { contributionDays { date contributionCount color } } }
     }
