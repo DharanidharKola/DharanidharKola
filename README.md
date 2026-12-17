@@ -1,3 +1,5 @@
+# Dharanidhar Kola
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
   <img src="./profile/cards/header-light.svg" alt="Pixel-art profile header" width="100%" />
@@ -86,6 +88,9 @@
 </div>
 
 <div align="center">
+<div align="left" style="padding: 8px 0 12px;">
+<span style="color:#E1141A;">■</span> <strong>connect --social</strong>
+</div>
 <table>
 <tr>
 <td width="23%">
