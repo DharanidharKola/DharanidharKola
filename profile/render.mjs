@@ -261,8 +261,7 @@ const files={
  for (const [i,l] of config.links.entries()) { const path=resolve(outDir,`link-${i+1}-${theme}.svg`); await writeFile(path,cardLink(l,theme)); all.push({key:`link-${i+1}`,theme,path:`profile/cards/link-${i+1}-${theme}.svg`}); }
 }
 
-const picture=(key,alt,width)=>`<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${key}-dark.svg">\n  <img src="./profile/cards/${key}-light.svg" alt="${esc(alt)}" width="${width}" />\n</picture>`;
-
+const picture=(key,alt,width)=>`<img src="./profile/cards/${key}-dark.svg" alt="${esc(alt)}" width="${width}" />`;
 
 let readme = `# ${config.fullName}
 
