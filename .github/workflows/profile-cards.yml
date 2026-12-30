@@ -37,7 +37,7 @@ jobs:
           git add README.md package-lock.json profile/cards/
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh animated profile cards"
-            git pull --rebase origin main
+            git -c rebase.autoStash=true pull --rebase origin main
             git push origin main
           else
             echo "No generated changes to commit."
