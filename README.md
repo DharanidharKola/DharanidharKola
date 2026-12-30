@@ -1,3 +1,5 @@
+# Dharanidhar Kola
+
 <img src="./profile/cards/header-dark.svg" alt="Pixel-art profile header" width="100%" />
 
 <img src="./profile/cards/about-dark.svg" alt="About me as a git commit log" width="100%" />
